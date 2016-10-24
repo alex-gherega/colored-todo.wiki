@@ -11,6 +11,22 @@ To run the app on your device/emulator:
 
 [Lein-droid](https://github.com/clojure-android/lein-droid), [Neko](https://github.com/clojure-android/neko) and [CIDER](https://github.com/clojure-emacs/cider/wiki/Installation)
 
+## How to use the app
+If you can find  amore basic and user friendly UI I'm looking forward to hearing about it.
+You basically have a single screen app containing:
+* a tiny menu section at the top (use single clicks to launch the menu - which will open the todo-browser dialog)
+* the todo screen in the middle (this contains the colored checkitems for your TODO list)
+* an add button at the bottom (use a short touch to add new checkitem to your TODO; use a long-touch to save the current TODO and create a new empty one)
+
+## The todo section of the screen
+* is initially empty
+* use the add button to insert new checkitems
+* you get max 8 checkitems on a todo list
+* you can touch a checkitem to change it status (from unchecked to checked)
+* you get two checked states: ok-check and bad-check (the latter is for when you attended to that item but things went bad and couldn't finish it)
+* you can continuously cycle the states of an item (checked, ok-checked, bad-checked)
+* a long touch on a checkitem will show you what that todo-item on the list is about and allows you to change that information
+
 ## Screenshots
 
 <img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-115922.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120048.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120225.png" width="200px"/>
