@@ -10,3 +10,9 @@ To run the app on your device/emulator:
 ## What's the tech stack
 
 [Lein-droid](https://github.com/clojure-android/lein-droid), [Neko](https://github.com/clojure-android/neko) and [CIDER](https://github.com/clojure-emacs/cider/wiki/Installation)
+
+## Screenshots
+
+![](https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120014.jpg)
+![](https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120048.png)
+![](https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120225.png)
