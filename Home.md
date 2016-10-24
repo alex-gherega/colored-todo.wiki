@@ -1,3 +1,4 @@
+<img src="https://github.com/alex-gherega/colored-todo/blob/master/codo/assets/logo.png" width="100px"> # 
 # Colored todo
 .. or Codo for short
 
