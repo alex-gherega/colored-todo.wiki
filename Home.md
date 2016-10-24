@@ -12,7 +12,11 @@ To run the app on your device/emulator:
 [Lein-droid](https://github.com/clojure-android/lein-droid), [Neko](https://github.com/clojure-android/neko) and [CIDER](https://github.com/clojure-emacs/cider/wiki/Installation)
 
 ## How to use the app
-If you can find  amore basic and user friendly UI I'm looking forward to hearing about it.
+
+The most important thing is to allow yourself to experment and play with it. Trust me, you can't break it! One screen, some visual widgets and the basic touchscreen actions: touch, long touch.
+
+If you can find  a more basic and user friendly UI I'm looking forward to hearing about it.
+
 You basically have a single screen app containing:
 * a tiny menu section at the top (use single clicks to launch the menu - which will open the todo-browser dialog)
 * the todo screen in the middle (this contains the colored checkitems for your TODO list)
