@@ -9,4 +9,4 @@ To run the app on your device/emulator:
 
 ## What's the tech stack
 
-[Lein-droi](), [Neko]() and [CIDER]()
+[Lein-droid](https://github.com/clojure-android/lein-droid), [Neko](https://github.com/clojure-android/neko) and [CIDER](https://github.com/clojure-emacs/cider/wiki/Installation)
