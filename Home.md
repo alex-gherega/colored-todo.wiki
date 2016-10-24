@@ -13,4 +13,4 @@ To run the app on your device/emulator:
 
 ## Screenshots
 
-<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-115922.png" width="200px"/>&nbtb;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120048.png" width="200px"/>&nbtb;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120225.png" width="200px"/>
+<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-115922.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120048.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120225.png" width="200px"/>
