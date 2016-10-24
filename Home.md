@@ -15,9 +15,9 @@ To run the app on your device/emulator:
 
 ## How to use the app
 
-The most important thing is to allow yourself to experment and play with it. Trust me, you can't break it! One screen, some visual widgets and the basic touchscreen actions: touch, long touch.
+The most important thing is to allow yourself to experiment and play with it. Trust me, you can't break it! One screen, some visual widgets and the basic touchscreen actions: touch, long touch.
 
-If you can find  a more basic and user friendly UI I'm looking forward to hearing about it.
+If you can find a more basic and user friendly UI I'm looking forward to hearing about it.
 
 You basically have a single screen app containing:
 * a tiny menu section at the top (use single clicks to launch the menu - which will open the todo-browser dialog)
@@ -25,7 +25,8 @@ You basically have a single screen app containing:
 * an add button at the bottom (use a short touch to add new checkitem to your TODO; use a long-touch to save the current TODO and create a new empty one)
 
 ## The todo section of the screen
-* is initially empty
+..is initially empty
+
 * use the add button to insert new checkitems
 * you get max 8 checkitems on a todo list
 * you can touch a checkitem to change it status (from unchecked to checked)
