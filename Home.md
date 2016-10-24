@@ -25,7 +25,7 @@ You basically have a single screen app containing:
 * an add button at the bottom (use a short touch to add new checkitem to your TODO; use a long-touch to save the current TODO and create a new empty one)
 
 ## The todo section of the screen
-..is initially empty
+.. is initially empty
 
 * use the add button to insert new checkitems
 * you get max 8 checkitems on a todo list
