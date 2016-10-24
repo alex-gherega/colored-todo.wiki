@@ -27,7 +27,7 @@ You basically have a single screen app containing:
 * use the add button to insert new checkitems
 * you get max 8 checkitems on a todo list
 * you can touch a checkitem to change it status (from unchecked to checked)
-* you get two checked states: ok-check and inverted-check (e.g. use the latter for when you attended to that item but things went bad and couldn't finish it; or just use your own imagination to come up for a use for it)
+* you get two checked states: ok-check and inverted-check (e.g. use the latter for when you attended to that item but things went bad and couldn't finish it; or just use your own imagination to come up with a use for it)
 * you can continuously cycle the states of an item (checked, ok-checked, iverted-checked)
 * a long touch on a checkitem will show you what that todo-item on the list is about and allows you to change that information
 
