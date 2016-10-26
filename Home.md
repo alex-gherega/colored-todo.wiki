@@ -1,7 +1,7 @@
 <span>
 <h1><img src="https://github.com/alex-gherega/colored-todo/blob/master/codo/assets/logo.png" width="50px"/>Colored todo</h1>
 </span>
-.. or Codo for short
+.. or [Codo](https://play.google.com/store/apps/details?id=eu.icslab.gherega.alex.codo) for short
 
 ## Running
 To run the app on your device/emulator:
