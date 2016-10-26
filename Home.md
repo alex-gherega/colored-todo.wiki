@@ -36,4 +36,4 @@ You basically have a single screen app containing:
 
 ## Screenshots
 
-<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-115922.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120048.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/Screenshot_20161024-120225.png" width="200px"/>
+<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/codo-added-unchecked-items.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/codo-checked-items.png" width="200px"/>&#09;<img src="https://github.com/alex-gherega/colored-todo/blob/master/pics/codo-todo-details.png" width="200px"/>
